@@ -1,0 +1,25 @@
+body {
+    background-color: #f5f5dc; /* ベージュ */
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.game-card {
+    background-color: #e0f2f1; /* 薄水色 */
+    border-radius: 15px;
+    display: inline-block;
+}
+
+#gameCanvas {
+    background-color: #f0fff0; /* 薄緑色 */
+    border: 4px solid #b2dfdb;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.stats {
+    color: #546e7a;
+    font-weight: bold;
+}
